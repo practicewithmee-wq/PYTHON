@@ -1,0 +1,23 @@
+2026-11-27 00:21:12,984 | INFO | Organizing: C:\Users\DDine\OneDrive\Desktop\PROJECT\Datheon_Python_Programming_Internship\TASK_3_ORGANIZER\TEST_FOLDER
+2026-11-27 00:21:12,989 | INFO | MOVED  beautiful-and-inspiring-picture-detailing-a-bright-hot-air-balloon-over-river-pure-cozy-perfect-for-creatives-moods-stock-image-free-photo.jpeg  ->  Images/beautiful-and-inspiring-picture-detailing-a-bright-hot-air-balloon-over-river-pure-cozy-perfect-for-creatives-moods-stock-image-free-photo.jpeg
+2026-11-27 00:21:12,994 | INFO | MOVED  capcut-explosion-sound.mp3  ->  Audio/capcut-explosion-sound.mp3
+2026-11-27 00:21:13,001 | INFO | MOVED  gunshot-sound.mp3  ->  Audio/gunshot-sound.mp3
+2026-11-27 00:21:13,031 | INFO | MOVED  images.jpg  ->  Images/images.jpg
+2026-11-27 00:21:13,035 | INFO | MOVED  istockphoto-157373207-612x612.jpg  ->  Images/istockphoto-157373207-612x612.jpg
+2026-11-27 00:21:13,041 | INFO | MOVED  istockphoto-814423752-612x612.jpg  ->  Images/istockphoto-814423752-612x612.jpg
+2026-11-27 00:21:13,048 | INFO | MOVED  vlipsy-dog-with-bone-complete-shock-uUUcbXJ6.mp4  ->  Videos/vlipsy-dog-with-bone-complete-shock-uUUcbXJ6.mp4
+2026-11-27 00:21:13,052 | INFO | MOVED  vlipsy-key-and-peele-sweating-yP5h0tBK.mp4  ->  Videos/vlipsy-key-and-peele-sweating-yP5h0tBK.mp4
+2026-11-27 00:21:13,061 | INFO | MOVED  vlipsy-nature-laughing-lion-Rjgum9lT.mp4  ->  Videos/vlipsy-nature-laughing-lion-Rjgum9lT.mp4
+2026-11-27 00:21:13,062 | INFO | 
+============================================
+2026-11-27 00:21:13,062 | INFO |              EXECUTION SUMMARY              
+2026-11-27 00:21:13,062 | INFO | ============================================
+2026-11-27 00:21:13,063 | INFO |   Audio            2
+2026-11-27 00:21:13,063 | INFO |   Images           4
+2026-11-27 00:21:13,064 | INFO |   Videos           3
+2026-11-27 00:21:13,064 | INFO | --------------------------------------------
+2026-11-27 00:21:13,064 | INFO |   Files moved                9
+2026-11-27 00:21:13,064 | INFO |   Renamed (name clash)       0
+2026-11-27 00:21:13,065 | INFO |   Skipped                    0
+2026-11-27 00:21:13,065 | INFO |   Errors                     0
+2026-11-27 00:21:13,065 | INFO | ============================================
