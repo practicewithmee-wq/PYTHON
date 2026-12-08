@@ -10,12 +10,12 @@ Datheon_Python_Programming_Internship/
 ├── ORGANIZER/
 │   ├── TAST_FOLDER
 │   ├── organizer.log
-│   ├── Organizer.py
-│   └── portfolio_summary.csv
-├── TASK_3_ORGANIZER/
-│   ├── TAST_FOLDER
-│   ├── organizer.log
 │   └── Organizer.py
+├── PORTFOLIO/
+│   ├── PORTFOLIO.py
+│   ├── constituents.csv
+│   └── portfolio_summary.csv
+│   └── sample_prices.csv
 └── README.md
 ```
 
@@ -28,7 +28,7 @@ The words come from `words.txt`, which is the Google 10,000 common English words
 Run it:
 
 ```
-cd TASK_1_HANGMAN
+cd HANGMAN_GAME
 python Hangman_Game.py
 ```
 
@@ -44,7 +44,7 @@ A few things I added along the way:
 About prices: the S&P 500 file doesn't have any, so I made `sample_prices.csv`. Only a few of the well-known stocks have realistic numbers. The rest are made-up placeholders, so don't treat them as real market data. If you want real prices, install yfinance and run it with `--live`. It falls back to the sample file if that fails.
 
 ```
-cd TASK_2_PORTFOLIO
+cd PORTFOLIO
 python portfolio.py
 python portfolio.py --live
 ```
